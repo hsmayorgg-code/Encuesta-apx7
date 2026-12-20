@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="es" translate="no" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="content-language" content="es-CO" />
+  <meta name="google" content="notranslate" />
+
+  <title>AYÚDANOS A CONOCER TUS NECESIDADES · Validación Pre-Lanzamiento | Colombia</title>
+  <meta name="description" content="AYÚDANOS A CONOCER TUS NECESIDADES. Encuesta confidencial de 4 minutos en Colombia y reserva 20% de descuento fundador." />
+
+  <!-- Open Graph: Imagen y texto para WhatsApp, Facebook, LinkedIn y Telegram -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:site_name" content="AYÚDANOS A CONOCER TUS NECESIDADES" />
+  <meta property="og:title" content="AYÚDANOS A CONOCER TUS NECESIDADES · 20% OFF Fundador" />
+  <meta property="og:description" content="AYÚDANOS A CONOCER TUS NECESIDADES. Encuesta confidencial de 4 minutos en Colombia y reserva 20% de descuento fundador." />
+  <meta property="og:image" content="og-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AYÚDANOS A CONOCER TUS NECESIDADES · 20% OFF Fundador" />
+  <meta name="twitter:description" content="AYÚDANOS A CONOCER TUS NECESIDADES. Encuesta confidencial de 4 minutos en Colombia y reserva 20% de descuento fundador." />
+  <meta name="twitter:image" content="og-preview.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#06080B',
+            surface: '#0D1117',
+            card: '#11161F',
+            cyanlux: '#00D4FF',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #06080B;
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      font-size: 16px;
+    }
+    .glass-luxury {
+      background: linear-gradient(155deg, rgba(17, 22, 31, 0.96) 0%, rgba(6, 8, 11, 0.99) 100%);
+      border: 1.5px solid rgba(0, 212, 255, 0.35);
+      box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.9), inset 0 1px 0 0 rgba(255, 255, 255, 0.14);
+    }
+    .option-card {
+      transition: all 0.18s ease;
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      background: #0D1117;
+      color: #FFFFFF;
+      min-height: 72px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+    }
+    .option-card:hover {
+      border-color: #00D4FF;
+      background: #131B26;
+    }
+    .option-card:focus-visible {
+      outline: 3px solid #00D4FF;
+      outline-offset: 2px;
+    }
+    .option-card.selected {
+      border: 2px solid #00D4FF;
+      background: #09222C;
+      box-shadow: 0 0 0 1px #00D4FF, 0 10px 24px rgba(0, 212, 255, 0.18);
+    }
+    .option-card.selected .check-indicator {
+      background-color: #00D4FF;
+      border-color: #00D4FF;
+      color: #06080B;
+      font-weight: 800;
+    }
+    .hero-radial {
+      background: radial-gradient(circle at 78% 25%, rgba(0, 212, 255, 0.14) 0%, rgba(6, 8, 11, 0) 58%);
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(-1deg); }
+      50% { transform: translateY(-8px) rotate(1deg); }
+    }
+    .sachet-float {
+      animation: floatSlow 5.5s ease-in-out infinite;
+    }
+    .multi-badge {
+      background-color: #00D4FF;
+      color: #06080B;
+      font-weight: 700;
+    }
+    .single-badge {
+      background-color: #FFFFFF;
+      color: #06080B;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-cyanlux selection:text-obsidian">
+
+  <!-- Encabezado -->
+  <header class="sticky top-0 z-40 border-b border-white/20 bg-obsidian/95 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="h-3 w-3 rounded-full bg-cyanlux"></span>
+        <span class="text-xs sm:text-sm uppercase tracking-[0.2em] text-white font-semibold">Proyecto en Desarrollo · Colombia</span>
+      </div>
+      <a href="#encuesta" class="px-5 py-2.5 rounded-xl bg-cyanlux text-obsidian text-xs sm:text-sm font-bold uppercase tracking-wider hover:bg-white transition">
+        Ir a la Encuesta
+      </a>
+    </div>
+  </header>
+
+  <!-- Portada -->
+  <section class="hero-radial relative border-b border-white/15">
+    <div class="max-w-6xl mx-auto px-5 py-14 lg:py-20 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-cyanlux bg-obsidian text-cyanlux text-xs sm:text-sm font-semibold tracking-wide">
+          <span>Validación Confidencial · 18 a 70+ años</span>
+          <span class="text-white/50">•</span>
+          <span>4 Minutos</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.08] text-white">
+          Bienestar físico y claridad mental, <span class="italic text-cyanlux">en un solo sobre de 15g.</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-white/90 leading-relaxed max-w-2xl">
+          Ayúdanos a conocer tus necesidades. Estamos desarrollando en Colombia una fórmula integral pensada para todo tipo de rutina: personas activas, trabajo de oficina, vida sedentaria o adultos mayores que buscan apoyar su energía, memoria y movilidad en <strong class="text-cyanlux font-semibold">5 segundos</strong>.
+        </p>
+
+        <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-1 max-w-xl">
+          <div class="glass-luxury rounded-2xl p-4 text-center">
+            <div class="text-cyanlux font-serif text-2xl sm:text-3xl font-bold">15g</div>
+            <div class="text-xs text-white/85 mt-1 font-medium">Sachet Abre Fácil</div>
+          </div>
+          <div class="glass-luxury rounded-2xl p-4 text-center">
+            <div class="text-white font-serif text-2xl sm:text-3xl font-bold">5 seg</div>
+            <div class="text-xs text-white/85 mt-1 font-medium">Fácil de Preparar</div>
+          </div>
+          <div class="glass-luxury rounded-2xl p-4 text-center">
+            <div class="text-cyanlux font-serif text-2xl sm:text-3xl font-bold">20%</div>
+            <div class="text-xs text-white/85 mt-1 font-medium">Dto. Fundador</div>
+          </div>
+        </div>
+
+        <div class="pt-2">
+          <a href="#encuesta" class="px-7 py-4 rounded-xl bg-cyanlux text-obsidian font-bold text-sm sm:text-base uppercase tracking-wider hover:bg-white transition inline-flex items-center gap-2.5">
+            <span>Responder Encuesta y Obtener 20%</span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Sachet 15g -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="relative w-full max-w-sm flex flex-col items-center">
+          <svg viewBox="0 0 320 430" class="w-64 sm:w-76 h-auto sachet-float drop-shadow-[0_24px_36px_rgba(0,0,0,0.95)]" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="foilBody" x1="40" y1="20" x2="280" y2="410" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#151C26"/>
+                <stop offset="50%" stop-color="#06080B"/>
+                <stop offset="100%" stop-color="#111822"/>
+              </linearGradient>
+            </defs>
+            <rect x="52" y="24" width="216" height="382" rx="22" fill="url(#foilBody)" stroke="#00D4FF" stroke-width="2.2"/>
+            <rect x="53" y="25" width="214" height="28" rx="10" fill="#0D1117" stroke="rgba(255,255,255,0.2)"/>
+            <path d="M52 68 L66 74 L52 80 Z" fill="#06080B"/>
+            <path d="M268 68 L254 74 L268 80 Z" fill="#06080B"/>
+            <line x1="72" y1="74" x2="248" y2="74" stroke="#00D4FF" stroke-width="1.5" stroke-dasharray="5 5"/>
+            <text x="160" y="65" text-anchor="middle" fill="#00D4FF" font-size="8.5" font-family="Plus Jakarta Sans, sans-serif" letter-spacing="2.2" font-weight="700">ABRE FÁCIL · 15G</text>
+            <circle cx="160" cy="154" r="38" stroke="#00D4FF" stroke-width="1.6"/>
+            <circle cx="160" cy="154" r="27" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.45"/>
+            <path d="M146 140 C168 146, 152 162, 174 168" stroke="#00D4FF" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M174 140 C152 146, 168 162, 146 168" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <text x="160" y="222" text-anchor="middle" fill="#FFFFFF" font-size="14" font-family="Cormorant Garamond, serif" letter-spacing="3" font-weight="700">EDICIÓN FUNDADOR</text>
+            <text x="160" y="244" text-anchor="middle" fill="#00D4FF" font-size="10" font-family="Plus Jakarta Sans, sans-serif" letter-spacing="2" font-weight="700">FÓRMULA INTEGRAL</text>
+            <line x1="90" y1="266" x2="230" y2="266" stroke="rgba(255,255,255,0.22)"/>
+            <text x="160" y="294" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-family="Plus Jakarta Sans, sans-serif" letter-spacing="1.2">SOLUBLE EN 5 SEGUNDOS</text>
+            <text x="160" y="314" text-anchor="middle" fill="rgba(255,255,255,0.75)" font-size="8.5" font-family="Plus Jakarta Sans, sans-serif" letter-spacing="1">CUERPO · MENTE · RUTINA</text>
+            <rect x="112" y="338" width="96" height="34" rx="17" fill="#09222C" stroke="#00D4FF" stroke-width="1.5"/>
+            <text x="160" y="360" text-anchor="middle" fill="#FFFFFF" font-size="12" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" letter-spacing="1.5">15g NETO</text>
+            <rect x="53" y="382" width="214" height="23" rx="9" fill="#0D1117" stroke="rgba(255,255,255,0.2)"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Encuesta -->
+  <section id="encuesta" class="py-14 sm:py-20 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-9 space-y-3">
+        <span class="text-xs sm:text-sm uppercase tracking-[0.22em] text-cyanlux font-bold">Co-Creación · Acceso Fundador</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Responde y reserva tu 20% de descuento</h2>
+        <p class="text-sm sm:text-base text-white/80 max-w-2xl mx-auto">
+          Cada bloque exige responder todas las preguntas para evitar saltos accidentales. En las tarjetas con insignia celeste (<strong class="text-cyanlux">Selección múltiple</strong>) puedes hacer varias elecciones.
+        </p>
+      </div>
+
+      <div id="survey-container" class="glass-luxury rounded-3xl p-5 sm:p-10">
+        <!-- Barra de progreso -->
+        <div class="mb-8">
+          <div class="flex justify-between items-center text-xs sm:text-sm mb-2.5">
+            <span id="step-label" class="uppercase tracking-wider text-cyanlux font-bold">Bloque 1 de 4 · Perfil y Rutina</span>
+            <span id="progress-percent" class="text-white font-semibold">25%</span>
+          </div>
+          <div class="w-full h-2.5 bg-white/15 rounded-full overflow-hidden">
+            <div id="progress-bar" class="h-full bg-cyanlux transition-all duration-300 rounded-full" style="width: 25%"></div>
+          </div>
+        </div>
+
+        <form id="validation-form" novalidate>
+
+          <!-- BLOQUE 1 -->
+          <div class="survey-step space-y-9" data-step="1">
+            <div class="space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label class="text-lg sm:text-xl font-bold text-white">
+                  <span class="text-cyanlux mr-1">01.</span> ¿En qué rango de edad te encuentras?
+                </label>
+                <span class="single-badge text-xs px-3 py-1 rounded-full">Elige 1 opción</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 items-stretch" data-question="p1_edad" data-type="single">
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="18 - 25 años"><span>18 a 25 años</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="26 - 40 años"><span>26 a 40 años</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="41 - 55 años"><span>41 a 55 años</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="56 - 70+ años"><span>56 a 70+ años</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+              </div>
+            </div>
+
+            <div class="space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label class="text-lg sm:text-xl font-bold text-white">
+                  <span class="text-cyanlux mr-1">02.</span> ¿Cuál describe mejor tu estilo de vida actual?
+                </label>
+                <span class="single-badge text-xs px-3 py-1 rounded-full">Elige 1 opción</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 items-stretch" data-question="p2_ritmo" data-type="single">
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Trabajo de oficina / mayormente sedentario"><span>Trabajo de oficina o rutina mayormente sedentaria</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Actividad física moderada o caminata diaria"><span>Actividad física moderada o caminatas frecuentes</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Entrenamiento intenso o deporte constante"><span>Entrenamiento intenso o deporte constante</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Adulto mayor buscando apoyo físico y cognitivo"><span>Etapa madura / adulto mayor (apoyo físico y memoria)</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+              </div>
+            </div>
+
+            <div class="space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label class="text-lg sm:text-xl font-bold text-white">
+                  <span class="text-cyanlux mr-1">03.</span> ¿Tomas actualmente algún suplemento o bebida funcional?
+                </label>
+                <span class="single-badge text-xs px-3 py-1 rounded-full">Elige 1 opción</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 items-stretch" data-question="p3_consumo_actual" data-type="single">
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="No tomo nada actualmente"><span>No tomo nada, pero quiero empezar</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="1 a 2 suplementos"><span>1 a 2 productos al día</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="3 a 4 frascos separados"><span>3 a 4 frascos o cápsulas distintas</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="5 o más suplementos"><span>5 o más productos en mi rutina</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- BLOQUE 2 -->
+          <div class="survey-step hidden space-y-9" data-step="2">
+            <div class="space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label class="text-lg sm:text-xl font-bold text-white">
+                  <span class="text-cyanlux mr-1">04.</span> ¿Qué te frena más al cuidar tu salud con suplementos?
+                </label>
+                <span class="multi-badge text-xs px-3 py-1 rounded-full">Selección múltiple · Varias elecciones (hasta 4)</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-cyanlux font-medium">
+                <span>Puedes marcar 1 o varias opciones en este bloque.</span>
+                <span data-counter="p4_frustracion" class="text-white/85">Elegidas: 0/4</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 items-stretch" data-question="p4_frustracion" data-type="multi" data-max="4">
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Cargar varios frascos o pastilleros"><span>Cargar varios frascos o pastilleros</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Olvidar las tomas diarias"><span>Olvidar las tomas durante el día</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Sabores pesados o dificultad para tragar"><span>Sabores pesados o dificultad para tragar</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Sumar gastos por separado"><span>Gastar de más comprando cada cosa aparte</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+              </div>
+            </div>
+
+            <div class="space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label class="text-lg sm:text-xl font-bold text-white">
+                  <span class="text-cyanlux mr-1">05.</span> ¿Qué beneficios y activos te gustaría reunir en un solo sobre?
+                </label>
+                <span class="multi-badge text-xs px-3 py-1 rounded-full">Selección múltiple · Varias elecciones</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-cyanlux font-medium">
+                <span>Marca todas las opciones que quieras combinar.</span>
+                <span data-counter="p5_activos_multi" class="text-white/85">Elegidas: 0</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 items-stretch" data-question="p5_activos_multi" data-type="multi">
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Fuerza física y energía celular (Creatina)"><span>Fuerza física y energía (Creatina)</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Memoria, enfoque y agilidad mental (Melena de León)"><span>Memoria y enfoque (Melena de León)</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Calma, estrés y descanso (Magnesio)"><span>Calma y descanso (Magnesio)</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Articulaciones, piel y movilidad (Colágeno)"><span>Articulaciones y piel (Colágeno)</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Masa muscular y saciedad (Proteína / BCAA)"><span>Masa muscular (Proteína / BCAA)</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Defensas y vitalidad (Vitaminas)"><span>Defensas y vitalidad (Vitaminas)</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Hidratación diaria (Electrolitos)"><span>Hidratación diaria (Electrolitos)</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Resiliencia al cansancio (Adaptógenos)"><span>Resiliencia al cansancio (Adaptógenos)</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+              </div>
+            </div>
+
+            <div class="space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label class="text-lg sm:text-xl font-bold text-white">
+                  <span class="text-cyanlux mr-1">06.</span> ¿A qué hora te resultaría más fácil tomarlo cada día?
+                </label>
+                <span class="single-badge text-xs px-3 py-1 rounded-full">Elige 1 opción</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 items-stretch" data-question="p6_momento" data-type="single">
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="En la mañana al despertar"><span>En la mañana al despertar</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Antes o después de moverme"><span>Antes o después de moverme</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="A media tarde en el trabajo"><span>A media tarde en el trabajo</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="En la noche para descansar"><span>En la noche para descansar</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- BLOQUE 3 -->
+          <div class="survey-step hidden space-y-9" data-step="3">
+            <div class="space-y-3.5 p-5 rounded-2xl border border-cyanlux bg-[#09222C]/60">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label class="text-lg sm:text-xl font-bold text-white">
+                  <span class="text-cyanlux mr-1">07.</span> ¿Qué tanto te interesa un formato sachet portátil de 15g abre fácil?
+                </label>
+                <span class="single-badge text-xs px-3 py-1 rounded-full">Elige 1 puntaje</span>
+              </div>
+              <p class="text-sm text-white/85">Se rasga con la mano sin tijeras y se disuelve en agua en segundos.</p>
+              <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 items-stretch pt-1" data-question="p7_interes_sachet_15g" data-type="single">
+                <button type="button" class="option-card rounded-2xl p-4 text-center flex-col justify-center" data-value="1 - Nada"><span class="text-xl font-bold text-white">1</span><span class="text-xs text-white/80">Nada</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-center flex-col justify-center" data-value="2 - Poco"><span class="text-xl font-bold text-white">2</span><span class="text-xs text-white/80">Poco</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-center flex-col justify-center" data-value="3 - Regular"><span class="text-xl font-bold text-white">3</span><span class="text-xs text-white/80">Regular</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-center flex-col justify-center" data-value="4 - Alto"><span class="text-xl font-bold text-white">4</span><span class="text-xs text-white/80">Alto</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-center flex-col justify-center col-span-2 sm:col-span-1" data-value="5 - Muy alto"><span class="text-xl font-bold text-cyanlux">5</span><span class="text-xs text-cyanlux font-bold">Muy alto</span></button>
+              </div>
+            </div>
+
+            <div class="space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label class="text-lg sm:text-xl font-bold text-white">
+                  <span class="text-cyanlux mr-1">08.</span> ¿Qué sabores preferirías para tomar a diario?
+                </label>
+                <span class="multi-badge text-xs px-3 py-1 rounded-full">Selección múltiple · Hasta 3 opciones</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-cyanlux font-medium">
+                <span>Puedes hacer varias elecciones: marca hasta 3 sabores favoritos.</span>
+                <span data-counter="p8_sabores" class="text-white/85">Elegidas: 0/3</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 items-stretch" data-question="p8_sabores" data-type="multi" data-max="3">
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Tamarindo"><span>Tamarindo</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Flor de Jamaica"><span>Flor de Jamaica</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Kiwi Fresa"><span>Kiwi Fresa</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Kiwi Manzana"><span>Kiwi Manzana</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Limonada de Coco"><span>Limonada de Coco</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Mango Maracuyá"><span>Mango Maracuyá</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+              </div>
+            </div>
+
+            <div class="space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label class="text-lg sm:text-xl font-bold text-white">
+                  <span class="text-cyanlux mr-1">09.</span> Rango de inversión mensual (COP) para 30 sachets de 15g:
+                </label>
+                <span class="single-badge text-xs px-3 py-1 rounded-full">Elige 1 opción</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 items-stretch" data-question="p9_precio_cop" data-type="single">
+                <button type="button" class="option-card rounded-2xl p-4 text-left" data-value="$140.000 - $169.000 COP"><div class="text-sm sm:text-base font-bold text-white">$140.000 – $169.000 COP<div class="text-xs text-cyanlux font-semibold mt-1">Con 20% OFF: desde $112.000 COP</div></div><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left" data-value="$170.000 - $199.000 COP"><div class="text-sm sm:text-base font-bold text-white">$170.000 – $199.000 COP<div class="text-xs text-cyanlux font-semibold mt-1">Con 20% OFF: desde $136.000 COP</div></div><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left" data-value="$200.000 - $239.000 COP"><div class="text-sm sm:text-base font-bold text-white">$200.000 – $239.000 COP<div class="text-xs text-cyanlux font-semibold mt-1">Con 20% OFF: desde $160.000 COP</div></div><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left" data-value="Más de $240.000 COP"><div class="text-sm sm:text-base font-bold text-white">Más de $240.000 COP<div class="text-xs text-white/75 font-medium mt-1">Máxima concentración y pureza</div></div><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+              </div>
+            </div>
+
+            <div class="space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label class="text-lg sm:text-xl font-bold text-white">
+                  <span class="text-cyanlux mr-1">10.</span> ¿Cómo preferirías comprarlo al lanzar?
+                </label>
+                <span class="multi-badge text-xs px-3 py-1 rounded-full">Selección múltiple · Varias elecciones</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-cyanlux font-medium">
+                <span>Marca todos los canales de compra que te interesen.</span>
+                <span data-counter="p10_canal_compra_multi" class="text-white/85">Elegidas: 0</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 items-stretch" data-question="p10_canal_compra_multi" data-type="multi">
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Suscripción mensual VIP"><span>Suscripción mensual VIP</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Tienda online oficial"><span>Tienda online oficial</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Pedido directo por WhatsApp"><span>Pedido directo por WhatsApp</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Estudios, gimnasios o tiendas saludables"><span>Estudios, gimnasios o tiendas saludables</span><span class="check-indicator w-6 h-6 shrink-0 rounded-md border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- BLOQUE 4 -->
+          <div class="survey-step hidden space-y-7" data-step="4">
+            <div class="p-4 rounded-2xl bg-[#09222C] border border-cyanlux flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-cyanlux text-obsidian font-extrabold flex items-center justify-center shrink-0 text-sm">20%</div>
+              <p class="text-sm sm:text-base text-white">
+                Completa tus datos para generar tu código de <strong class="text-cyanlux">20% de descuento</strong> y habilitar el botón de compartir por WhatsApp.
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <label class="text-lg sm:text-xl font-bold text-white block">
+                <span class="text-cyanlux mr-1">11.</span> Datos para reservar tu beneficio
+              </label>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs uppercase tracking-wider text-white/80 mb-1.5 font-semibold">Nombre completo *</label>
+                  <input type="text" id="lead-nombre" required placeholder="Ej. Sofía Gómez" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-white/35 text-white text-base focus:outline-none focus:border-cyanlux" />
+                </div>
+                <div>
+                  <label class="block text-xs uppercase tracking-wider text-white/80 mb-1.5 font-semibold">WhatsApp (Colombia) *</label>
+                  <input type="tel" id="lead-whatsapp" required placeholder="Ej. +57 300 000 0000" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-white/35 text-white text-base focus:outline-none focus:border-cyanlux" />
+                </div>
+                <div>
+                  <label class="block text-xs uppercase tracking-wider text-white/80 mb-1.5 font-semibold">Correo electrónico *</label>
+                  <input type="email" id="lead-email" required placeholder="correo@ejemplo.com" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-white/35 text-white text-base focus:outline-none focus:border-cyanlux" />
+                </div>
+                <div>
+                  <label class="block text-xs uppercase tracking-wider text-white/80 mb-1.5 font-semibold">Ciudad *</label>
+                  <input type="text" id="lead-ciudad" required placeholder="Ej. Medellín, Bogotá, Cali" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-white/35 text-white text-base focus:outline-none focus:border-cyanlux" />
+                </div>
+              </div>
+            </div>
+
+            <div class="space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label class="text-lg sm:text-xl font-bold text-white">
+                  <span class="text-cyanlux mr-1">12.</span> ¿Cómo deseas que te avisemos al lanzar?
+                </label>
+                <span class="single-badge text-xs px-3 py-1 rounded-full">Elige 1 opción</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 items-stretch" data-question="p12_interes_preventa" data-type="single">
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Acceso VIP a suscripción"><span>Acceso VIP a suscripción</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Primera caja con 20% OFF"><span>Primera caja con 20% OFF</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+                <button type="button" class="option-card rounded-2xl p-4 text-left text-sm sm:text-base font-medium" data-value="Solo aviso de lanzamiento"><span>Solo aviso de lanzamiento</span><span class="check-indicator w-6 h-6 shrink-0 rounded-full border-2 border-white/60 flex items-center justify-center text-xs">✓</span></button>
+              </div>
+            </div>
+
+            <label class="flex items-start gap-3.5 cursor-pointer p-4 rounded-2xl border border-white/25 bg-obsidian">
+              <input type="checkbox" id="habeas-data" class="mt-1 accent-cyanlux w-5 h-5 shrink-0" required />
+              <span class="text-xs sm:text-sm text-white/85 leading-relaxed">
+                Autorizo el tratamiento de mis datos personales bajo la <strong class="text-white">Ley 1581 de 2012 (Habeas Data Colombia)</strong> para investigación de producto y envío de mi descuento del 20%.
+              </span>
+            </label>
+          </div>
+
+          <!-- Aviso de error -->
+          <div id="form-error" class="hidden mt-6 p-4 rounded-xl bg-obsidian border-2 border-cyanlux text-cyanlux text-sm font-semibold">
+            Por favor responde todas las preguntas de este bloque antes de avanzar.
+          </div>
+
+          <!-- Botones de navegación -->
+          <div class="mt-8 pt-6 border-t border-white/20 flex items-center justify-end gap-3">
+            <button type="button" id="btn-next" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-cyanlux text-obsidian font-bold text-sm sm:text-base uppercase tracking-wider hover:bg-white transition">
+              Siguiente Bloque →
+            </button>
+            <button type="submit" id="btn-submit" class="hidden w-full sm:w-auto px-8 py-4 rounded-xl bg-cyanlux text-obsidian font-bold text-sm sm:text-base uppercase tracking-wider hover:bg-white transition">
+              Terminar y obtener mi código de 20% OFF
+            </button>
+          </div>
+        </form>
+
+        <!-- Pantalla de éxito -->
+        <div id="success-screen" class="hidden text-center py-8 space-y-6">
+          <div class="w-16 h-16 rounded-full bg-cyanlux text-obsidian flex items-center justify-center mx-auto text-3xl font-extrabold">✓</div>
+          <div class="space-y-2">
+            <span class="text-xs uppercase tracking-[0.22em] text-cyanlux font-bold">Descuento Reservado</span>
+            <h3 class="font-serif text-3xl sm:text-4xl font-bold text-white">¡Listo! Tu 20% OFF está activado</h3>
+            <p id="sync-status" class="text-sm sm:text-base text-white/85 max-w-md mx-auto">Guarda este código para tu primera compra o suscripción al lanzar.</p>
+          </div>
+          <div class="max-w-sm mx-auto p-5 rounded-2xl bg-obsidian border-2 border-cyanlux space-y-2">
+            <div class="text-xs uppercase tracking-widest text-white/75">Código Fundador</div>
+            <div id="generated-code" class="text-3xl font-mono font-bold tracking-widest text-cyanlux">VIP20-0000</div>
+            <button type="button" id="btn-copy-code" class="mt-2 px-4 py-2 rounded-lg bg-white text-obsidian font-bold text-xs uppercase hover:bg-cyanlux transition">
+              Copiar Código
+            </button>
+          </div>
+          <div class="pt-2 flex flex-wrap justify-center gap-3">
+            <button type="button" id="btn-share-wa" class="px-7 py-4 rounded-xl bg-cyanlux text-obsidian font-bold text-sm uppercase tracking-wider hover:bg-white transition">
+              Compartir Encuesta por WhatsApp
+            </button>
+            <button type="button" id="btn-new-response" class="px-6 py-4 rounded-xl border border-white/35 text-white font-semibold text-sm uppercase tracking-wider hover:bg-white/10 transition">
+              Nueva Respuesta
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="border-t border-white/15 py-9 px-5 text-center space-y-3 text-xs sm:text-sm text-white/70">
+    <p>Proyecto en Desarrollo · Colombia · Ley 1581 de 2012</p>
+    <button type="button" id="open-founder-modal" class="text-cyanlux underline underline-offset-4 font-semibold hover:text-white transition">
+      Panel Fundador · Ver Resultados y Exportar CSV
+    </button>
+  </footer>
+
+  <!-- Panel Fundador -->
+  <div id="founder-modal" class="hidden fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4">
+    <div class="glass-luxury rounded-3xl max-w-5xl w-full max-h-[88vh] flex flex-col overflow-hidden">
+      <div class="p-6 border-b border-white/15 flex items-center justify-between">
+        <h3 class="font-serif text-2xl font-bold text-white">Panel Fundador · Resultados Locales</h3>
+        <button type="button" id="close-founder-modal" class="w-10 h-10 rounded-full bg-white text-obsidian font-bold">✕</button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="text-sm text-white/85">Total respuestas en este dispositivo: <strong id="stat-total" class="text-cyanlux">0</strong></div>
+          <button type="button" id="btn-export-csv" class="px-5 py-2.5 rounded-xl bg-cyanlux text-obsidian font-bold text-xs uppercase">Descargar CSV</button>
+        </div>
+        <div class="overflow-x-auto border border-white/15 rounded-2xl">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="bg-obsidian text-cyanlux uppercase">
+              <tr>
+                <th class="p-3">Nombre</th>
+                <th class="p-3">WhatsApp</th>
+                <th class="p-3">Edad</th>
+                <th class="p-3">Sachet 15g</th>
+                <th class="p-3">Precio</th>
+                <th class="p-3">Código</th>
+              </tr>
+            </thead>
+            <tbody id="leads-table-body" class="divide-y divide-white/10"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'stealth_wellness_validation_leads_v2';
+    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx6UUBo1EVmbXglYYBGZa9YtGZ4rjOaXrj6qusGDG0D3_TVWZ37HpENIB61oOagiOMa/exec';
+    const SHARE_URL = (window.location.origin && window.location.protocol.startsWith('http'))
+      ? (window.location.origin + window.location.pathname)
+      : 'https://vermillion-twilight-c80330.netlify.app/';
+    const state = {
+      currentStep: 1,
+      totalSteps: 4,
+      answers: {
+        p1_edad: '', p2_ritmo: '', p3_consumo_actual: '',
+        p4_frustracion: [], p5_activos_multi: [], p6_momento: '',
+        p7_interes_sachet_15g: '', p8_sabores: [], p9_precio_cop: '',
+        p10_canal_compra_multi: [], p12_interes_preventa: ''
+      }
+    };
+    const stepLabels = [
+      'Bloque 1 de 4 · Perfil y Rutina',
+      'Bloque 2 de 4 · Fricciones y Activos',
+      'Bloque 3 de 4 · Formato 15g, Sabores e Inversión',
+      'Bloque 4 de 4 · Reserva y Código 20% OFF'
+    ];
+
+    function updateMultiCounter(qKey, max) {
+      const counter = document.querySelector(`[data-counter="${qKey}"]`);
+      if (!counter) return;
+      const count = (state.answers[qKey] || []).length;
+      counter.textContent = Number.isFinite(max) ? `Elegidas: ${count}/${max}` : `Elegidas: ${count}`;
+    }
+
+    document.querySelectorAll('[data-question]').forEach(group => {
+      const qKey = group.dataset.question;
+      const type = group.dataset.type;
+      const max = group.dataset.max ? parseInt(group.dataset.max, 10) : Infinity;
+
+      if (type === 'multi') updateMultiCounter(qKey, max);
+
+      group.querySelectorAll('.option-card').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const val = btn.dataset.value;
+          if (type === 'single') {
+            group.querySelectorAll('.option-card').forEach(b => b.classList.remove('selected'));
+            btn.classList.add('selected');
+            state.answers[qKey] = val;
+          } else {
+            const idx = state.answers[qKey].indexOf(val);
+            if (idx > -1) {
+              state.answers[qKey].splice(idx, 1);
+              btn.classList.remove('selected');
+            } else {
+              if (state.answers[qKey].length >= max) {
+                const firstVal = state.answers[qKey].shift();
+                group.querySelectorAll('.option-card').forEach(b => {
+                  if (b.dataset.value === firstVal) b.classList.remove('selected');
+                });
+              }
+              state.answers[qKey].push(val);
+              btn.classList.add('selected');
+            }
+            updateMultiCounter(qKey, max);
+          }
+          document.getElementById('form-error').classList.add('hidden');
+        });
+      });
+    });
+
+    function updateStepUI() {
+      document.querySelectorAll('.survey-step').forEach(el => {
+        el.classList.toggle('hidden', parseInt(el.dataset.step, 10) !== state.currentStep);
+      });
+      const pct = Math.round((state.currentStep / state.totalSteps) * 100);
+      document.getElementById('progress-bar').style.width = pct + '%';
+      document.getElementById('progress-percent').textContent = pct + '%';
+      document.getElementById('step-label').textContent = stepLabels[state.currentStep - 1];
+      document.getElementById('btn-next').classList.toggle('hidden', state.currentStep === state.totalSteps);
+      document.getElementById('btn-submit').classList.toggle('hidden', state.currentStep !== state.totalSteps);
+    }
+
+    function validateStep(step) {
+      const a = state.answers;
+      if (step === 1) return a.p1_edad && a.p2_ritmo && a.p3_consumo_actual;
+      if (step === 2) return a.p4_frustracion.length > 0 && a.p5_activos_multi.length > 0 && a.p6_momento;
+      if (step === 3) return a.p7_interes_sachet_15g && a.p8_sabores.length > 0 && a.p9_precio_cop && a.p10_canal_compra_multi.length > 0;
+      if (step === 4) {
+        return (
+          document.getElementById('lead-nombre').value.trim() &&
+          document.getElementById('lead-whatsapp').value.trim() &&
+          document.getElementById('lead-email').value.trim() &&
+          document.getElementById('lead-ciudad').value.trim() &&
+          a.p12_interes_preventa &&
+          document.getElementById('habeas-data').checked
+        );
+      }
+      return false;
+    }
+
+    document.getElementById('btn-next').addEventListener('click', () => {
+      if (!validateStep(state.currentStep)) {
+        document.getElementById('form-error').classList.remove('hidden');
+        return;
+      }
+      state.currentStep++;
+      updateStepUI();
+      document.getElementById('encuesta').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    document.getElementById('validation-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!validateStep(4)) {
+        document.getElementById('form-error').classList.remove('hidden');
+        return;
+      }
+
+      const submitBtn = document.getElementById('btn-submit');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Guardando respuestas...';
+
+      const code = 'VIP20-' + Math.floor(1000 + Math.random() * 9000);
+      const record = {
+        fecha: new Date().toLocaleString('es-CO'),
+        nombre: document.getElementById('lead-nombre').value.trim(),
+        whatsapp: document.getElementById('lead-whatsapp').value.trim(),
+        email: document.getElementById('lead-email').value.trim(),
+        ciudad: document.getElementById('lead-ciudad').value.trim(),
+        ...state.answers,
+        codigo: code
+      };
+
+      const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      existing.push(record);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(existing));
+
+      const payload = {
+        ...record,
+        p4_frustracion: (state.answers.p4_frustracion || []).join(' | ')
+      };
+
+      let synced = false;
+      if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL.startsWith('https://script.google.com/')) {
+        try {
+          await fetch(GOOGLE_SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          synced = true;
+        } catch (err) {
+          console.error('Error enviando a Google Sheets:', err);
+        }
+      }
+
+      document.getElementById('generated-code').textContent = code;
+      document.getElementById('sync-status').textContent = synced
+        ? 'Tu respuesta quedó registrada en Google Sheets y en este dispositivo. Guarda este código para tu primera compra o suscripción al lanzar.'
+        : 'Guarda este código para tu primera compra o suscripción al lanzar.';
+      document.getElementById('validation-form').classList.add('hidden');
+      document.getElementById('success-screen').classList.remove('hidden');
+    });
+
+    document.getElementById('btn-copy-code').addEventListener('click', () => {
+      navigator.clipboard.writeText(document.getElementById('generated-code').textContent);
+      document.getElementById('btn-copy-code').textContent = '¡Copiado!';
+    });
+
+    document.getElementById('btn-share-wa').addEventListener('click', () => {
+      const msg = encodeURIComponent('AYÚDANOS A CONOCER TUS NECESIDADES. Responde esta encuesta de bienestar (4 min) y obtén 20% de descuento para el lanzamiento: ' + SHARE_URL);
+      window.open('https://wa.me/?text=' + msg, '_blank');
+    });
+
+    document.getElementById('btn-new-response').addEventListener('click', () => location.reload());
+
+    document.getElementById('open-founder-modal').addEventListener('click', () => {
+      const data = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      document.getElementById('stat-total').textContent = data.length;
+      document.getElementById('leads-table-body').innerHTML = data.length
+        ? data.map(r => `<tr><td class="p-3">${r.nombre}</td><td class="p-3">${r.whatsapp}</td><td class="p-3">${r.p1_edad}</td><td class="p-3 text-cyanlux">${r.p7_interes_sachet_15g}</td><td class="p-3">${r.p9_precio_cop}</td><td class="p-3 font-mono text-cyanlux">${r.codigo}</td></tr>`).join('')
+        : '<tr><td colspan="6" class="p-5 text-center text-white/60">Sin respuestas todavía.</td></tr>';
+      document.getElementById('founder-modal').classList.remove('hidden');
+    });
+
+    document.getElementById('close-founder-modal').addEventListener('click', () => {
+      document.getElementById('founder-modal').classList.add('hidden');
+    });
+
+    document.getElementById('btn-export-csv').addEventListener('click', () => {
+      const data = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      if (!data.length) return alert('No hay datos para exportar.');
+      const headers = ['Fecha','Nombre','WhatsApp','Email','Ciudad','Edad','Ritmo','Consumo','Frustracion','Activos','Momento','Sachet15g','Sabores','PrecioCOP','Canales','Preventa','Codigo'];
+      const rows = data.map(r => {
+        const frustracionStr = Array.isArray(r.p4_frustracion) ? r.p4_frustracion.join(' | ') : (r.p4_frustracion || '');
+        return [r.fecha,r.nombre,r.whatsapp,r.email,r.ciudad,r.p1_edad,r.p2_ritmo,r.p3_consumo_actual,frustracionStr,(r.p5_activos_multi||[]).join(' | '),r.p6_momento,r.p7_interes_sachet_15g,(r.p8_sabores||[]).join(' | '),r.p9_precio_cop,(r.p10_canal_compra_multi||[]).join(' | '),r.p12_interes_preventa,r.codigo].map(v => `"${String(v||'').replace(/"/g,'""')}"`).join(',');
+      });
+      const blob = new Blob(['\uFEFF' + [headers.join(','), ...rows].join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'encuesta_validacion_v3.csv';
+      a.click();
+    });
+  </script>
+</body>
+</html>
